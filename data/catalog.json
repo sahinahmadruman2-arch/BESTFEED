@@ -1,0 +1,9 @@
+{
+  "project": "TOONFLIX",
+  "catalogueType": "static",
+  "note": "Verify each title's license and official viewing source before adding it. The initial video embeds are from the creator's official Blender channel.",
+  "titles": [
+    {"id":"bunny","title":"Big Buck Bunny","year":2008,"creator":"Blender Foundation","license":"CC BY 3.0","officialPage":"https://studio.blender.org/films/big-buck-bunny/","officialVideo":"https://www.youtube.com/watch?v=YE7VzlLtp-4"},
+    {"id":"sintel","title":"Sintel","year":2010,"creator":"Blender Foundation","license":"CC BY 3.0","officialPage":"https://studio.blender.org/films/sintel/","officialVideo":"https://www.youtube.com/watch?v=eRsGyueVLvQ"}
+  ]
+}

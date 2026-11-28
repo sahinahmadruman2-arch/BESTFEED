@@ -1,32 +1,31 @@
-# Anime in Our Heart 🍿
+# TOONFLIX
 
-A minimal-premium, mobile-friendly anime discovery interface.
+A static, mobile-first movie discovery and viewing interface for openly licensed films and creator-authorized video embeds.
 
-## Project principles
-- Independent original UI; no claim of ownership over anime or publisher content.
-- No backend, database, or third-party catalogue API.
-- Anime discovery metadata is stored in `data/anime.json`.
-- Watchlist and browsing history stay in browser LocalStorage.
-- Third-party viewing is by official publisher links. No video files are hosted or re-uploaded.
-- Add an embedded player only when the relevant rights holder/platform permits embedding and the video is authorized.
+## Stack
+- HTML, CSS and vanilla JavaScript
+- GitHub Pages hosting
+- LocalStorage for My List
+- No backend, database, API key or user account
 
-## Run locally
-Because the catalogue is loaded with `fetch()`, run this folder through a local static server (for example VS Code Live Server) rather than opening `index.html` directly.
+## Initial catalogue
+- **Big Buck Bunny** — Blender Foundation, Creative Commons Attribution 3.0 (CC BY 3.0)
+- **Sintel** — Blender Foundation, Creative Commons Attribution 3.0 (CC BY 3.0)
 
-## Add a title
-Edit `data/anime.json`. Each item should include:
-- `id`, `title`, `year`, `type`
-- `genres`, `synopsis`, `gradient`
-- `sourceSearchUrl` pointing to an official publisher or licensed source search/page
-- `sourceNote` explaining that language and regional availability must be checked
+Videos are embedded from the creator's official YouTube channel using YouTube's privacy-enhanced embed host. TOONFLIX does not download, host or re-upload video files.
 
-Do not label a title as Hindi-dubbed unless the official source confirms it.
+Before adding any title, verify its exact license, official viewing URL, embedding permissions, attribution requirements and regional restrictions. "Free to watch" does not automatically mean "free to re-upload". Do not add commercial streaming titles without permission.
 
-## Hosting
-Enable GitHub Pages for the `main` branch and `/(root)`.
+## Files
+- index.html — app shell
+- assets/css/style.css — responsive design
+- assets/js/app.js — catalogue UI, search, filters, modal player and local watchlist
+- data/catalog.json — human-readable source catalogue
 
-## Contact
-allreaders888@yahoo.com
+The initial UI catalogue is embedded in app.js so the site works on GitHub Pages without a fetch request or local server.
 
-## Disclaimer
-Anime titles, characters, artwork, audio and video belong to their respective owners. Anime in Our Heart is an independent fan-made discovery interface and is not affiliated with or endorsed by any publisher or streaming platform.
+## Deploy
+GitHub Pages → Deploy from branch → main → /(root).
+
+## Limitations
+No account sync, uploads, server-side recommendations or cross-device watch progress. My List is saved only in the current browser.
