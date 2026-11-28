@@ -1,9 +1,42 @@
 {
   "project": "TOONFLIX",
-  "catalogueType": "static",
-  "note": "Verify each title's license and official viewing source before adding it. The initial video embeds are from the creator's official Blender channel.",
-  "titles": [
-    {"id":"bunny","title":"Big Buck Bunny","year":2008,"creator":"Blender Foundation","license":"CC BY 3.0","officialPage":"https://studio.blender.org/films/big-buck-bunny/","officialVideo":"https://www.youtube.com/watch?v=YE7VzlLtp-4"},
-    {"id":"sintel","title":"Sintel","year":2010,"creator":"Blender Foundation","license":"CC BY 3.0","officialPage":"https://studio.blender.org/films/sintel/","officialVideo":"https://www.youtube.com/watch?v=eRsGyueVLvQ"}
-  ]
+  "catalogueType": "static-no-backend",
+  "playableOpenLicenseTitles": [
+    {
+      "id": "bunny",
+      "title": "Big Buck Bunny",
+      "year": 2008,
+      "creator": "Blender Foundation",
+      "license": "CC BY 3.0",
+      "officialPage": "https://studio.blender.org/films/big-buck-bunny/",
+      "officialVideo": "https://www.youtube.com/watch?v=YE7VzlLtp-4"
+    },
+    {
+      "id": "sintel",
+      "title": "Sintel",
+      "year": 2010,
+      "creator": "Blender Foundation",
+      "license": "CC BY 3.0",
+      "officialPage": "https://studio.blender.org/films/sintel/",
+      "officialVideo": "https://www.youtube.com/watch?v=eRsGyueVLvQ"
+    }
+  ],
+  "externalDiscoveryCollections": [
+    {
+      "title": "Public-domain animation collection",
+      "url": "https://www.hibingetv.com/discover/animation",
+      "note": "External collection advertises 227+ public-domain animation films; playback and item status are managed by that site."
+    },
+    {
+      "title": "Hindi cartoon guide",
+      "url": "https://aniloveindia.com/discover/hindi-cartoons-for-kids/",
+      "note": "External guide points to official-channel Hindi cartoon uploads."
+    },
+    {
+      "title": "Official Hindi-dubbed anime guide",
+      "url": "https://aniloveindia.com/discover/watch-official-hindi-dubbed-anime/",
+      "note": "External guide lists publisher-authorized Hindi anime sources; availability may vary by region."
+    }
+  ],
+  "policy": "Do not add unofficial reuploads or commercial titles without permission. Verify each title's official source, exact license, attribution, embed permission and regional availability."
 }
