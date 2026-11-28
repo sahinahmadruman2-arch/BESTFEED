@@ -108,6 +108,38 @@
       "creator": "Blender Studio",
       "license": "Official premiere page",
       "officialPage": "https://studio.blender.org/blog/singularity-premiere/"
+    },
+    {
+      "id": "tears-of-steel",
+      "title": "Tears of Steel",
+      "year": 2012,
+      "creator": "Blender Foundation",
+      "license": "Blender open-movie project; verify current terms on source",
+      "officialPage": "https://studio.blender.org/projects/tears-of-steel/"
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "year": 2018,
+      "creator": "Blender Studio",
+      "license": "Official catalogue entry; verify current terms on source",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "caminandes-llamigos",
+      "title": "Caminandes: Llamigos",
+      "year": 2016,
+      "creator": "Blender Studio",
+      "license": "Official catalogue entry; verify current terms on source",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "caminandes-gran-dillama",
+      "title": "Caminandes: Gran Dillama",
+      "year": 2013,
+      "creator": "Blender Studio",
+      "license": "Official catalogue entry; verify current terms on source",
+      "officialPage": "https://studio.blender.org/films/"
     }
   ],
   "externalDiscoveryCollections": [
