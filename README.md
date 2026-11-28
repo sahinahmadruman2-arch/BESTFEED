@@ -3,18 +3,16 @@
 A static, mobile-first discovery and viewing interface. No backend, database, API key or account system.
 
 ## What is included
-- Editorial, mobile-first streaming-inspired interface
-- Search, filters, title details, YouTube privacy-enhanced player
-- LocalStorage My List
-- Two playable, openly licensed Blender Foundation films: Big Buck Bunny and Sintel
-- External discovery guides for public-domain animation and official Hindi cartoon/anime sources
+- Editorial, mobile-first interface with search, filters, details and LocalStorage My List
+- **13 Blender Studio / Blender Foundation film entries** in the catalogue
+- Three titles have verified official YouTube embeds: Big Buck Bunny, Sintel and Spring
+- Other entries open the official Blender Studio film/project/premiere page rather than pretending an unverified embed is playable
+- External discovery guides for Hindi cartoons and Hindi-dubbed anime
 
-## Important catalogue note
-The playable TOONFLIX catalogue currently contains **2 verified open-license films**. The Discover page also links to external collections, including a collection advertising 227+ public-domain animated films and guides to Hindi cartoons and Hindi-dubbed anime. Those are external sites, not 227+ individually embedded TOONFLIX titles.
+## Catalogue accuracy
+The catalogue contains 13 entries, but not all are embedded players. Only Big Buck Bunny, Sintel and Spring are wired to verified official YouTube videos. The remaining entries open Blender Studio's official source pages. Viewing availability can vary.
 
-Doraemon, Naruto, Dragon Ball and other commercial franchises are copyrighted. Add them only when the rights holder publishes an official watch source or grants permission. Never use fan re-uploads or unauthorized streams. "Free to watch" does not mean free to rehost or embed.
-
-Before adding a title, verify the exact license, official viewing URL, embedding permissions, attribution requirements and regional restrictions.
+Doraemon, Naruto, Dragon Ball and other commercial franchises are copyrighted. Add them only when the rights holder publishes an official watch source or grants permission. Never use fan re-uploads or unauthorized streams.
 
 ## Stack
 - HTML, CSS and vanilla JavaScript
@@ -26,7 +24,7 @@ Before adding a title, verify the exact license, official viewing URL, embedding
 - index.html — page structure
 - assets/css/style.css — responsive visual system
 - assets/js/app.js — catalogue, search, filters, modals, player and watchlist
-- data/catalog.json — source and licence notes
+- data/catalog.json — catalogue and source notes
 
 ## Deploy
 GitHub Pages → Deploy from branch → main → /(root).
