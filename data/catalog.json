@@ -1,7 +1,7 @@
 {
   "project": "TOONFLIX",
   "catalogueType": "static-no-backend",
-  "playableOpenLicenseTitles": [
+  "titles": [
     {
       "id": "bunny",
       "title": "Big Buck Bunny",
@@ -19,24 +19,108 @@
       "license": "CC BY 3.0",
       "officialPage": "https://studio.blender.org/films/sintel/",
       "officialVideo": "https://www.youtube.com/watch?v=eRsGyueVLvQ"
+    },
+    {
+      "id": "elephants-dream",
+      "title": "Elephants Dream",
+      "year": 2006,
+      "creator": "Blender Foundation",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "spring",
+      "title": "Spring",
+      "year": 2019,
+      "creator": "Blender Foundation",
+      "license": "CC BY 4.0",
+      "officialPage": "https://studio.blender.org/projects/spring/pages/about/",
+      "officialVideo": "https://www.youtube.com/watch?v=WhWc3b3KhnY"
+    },
+    {
+      "id": "sprite-fright",
+      "title": "Sprite Fright",
+      "year": 2021,
+      "creator": "Blender Studio",
+      "license": "Official source page",
+      "officialPage": "https://studio.blender.org/blog/sprite-fright-premiere/"
+    },
+    {
+      "id": "agent-327",
+      "title": "Agent 327: Operation Barbershop",
+      "year": 2017,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "charge",
+      "title": "Charge",
+      "year": 2022,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "wing-it",
+      "title": "Wing It!",
+      "year": 2023,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "coffee-run",
+      "title": "Coffee Run",
+      "year": 2020,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "daily-dweebs",
+      "title": "The Daily Dweebs",
+      "year": 2017,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "glass-half",
+      "title": "Glass Half",
+      "year": 2015,
+      "creator": "Blender Studio",
+      "license": "Official source listing",
+      "officialPage": "https://studio.blender.org/films/"
+    },
+    {
+      "id": "cosmos-laundromat",
+      "title": "Cosmos Laundromat: First Cycle",
+      "year": 2015,
+      "creator": "Blender Foundation",
+      "license": "Official project page",
+      "officialPage": "https://studio.blender.org/projects/cosmos-laundromat/"
+    },
+    {
+      "id": "singularity",
+      "title": "Singularity",
+      "year": 2026,
+      "creator": "Blender Studio",
+      "license": "Official premiere page",
+      "officialPage": "https://studio.blender.org/blog/singularity-premiere/"
     }
   ],
   "externalDiscoveryCollections": [
     {
-      "title": "Public-domain animation collection",
-      "url": "https://www.hibingetv.com/discover/animation",
-      "note": "External collection advertises 227+ public-domain animation films; playback and item status are managed by that site."
-    },
-    {
       "title": "Hindi cartoon guide",
       "url": "https://aniloveindia.com/discover/hindi-cartoons-for-kids/",
-      "note": "External guide points to official-channel Hindi cartoon uploads."
+      "note": "External guide pointing to official-channel Hindi cartoon uploads."
     },
     {
       "title": "Official Hindi-dubbed anime guide",
       "url": "https://aniloveindia.com/discover/watch-official-hindi-dubbed-anime/",
-      "note": "External guide lists publisher-authorized Hindi anime sources; availability may vary by region."
+      "note": "External guide listing official Hindi anime sources; regional availability may vary."
     }
   ],
-  "policy": "Do not add unofficial reuploads or commercial titles without permission. Verify each title's official source, exact license, attribution, embed permission and regional availability."
+  "policy": "Do not add unofficial reuploads or commercial titles without permission. Verify the exact official source, license, attribution and regional availability for each title."
 }
